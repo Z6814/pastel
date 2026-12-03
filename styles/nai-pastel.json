@@ -1,0 +1,20 @@
+{
+  "xb": "xb-style-pack",
+  "v": 1,
+  "eng": "nai",
+  "styles": [
+    {
+      "eng": "nai",
+      "name": "粉彩厚涂",
+      "suffix": "score_9, score_8_up, score_7_up, source_anime, masterpiece, best quality, high detail, clean illustration, sharp focus, glossy highlights, vibrant colors, high saturation, smooth shading, crisp linework, (artist ciloranko:1.05), (yoneyama mai:1.16), zhibuji loom, (fuzichoco:0.86), (rella:1.1), (konya karasue:1.1), (hagimorijia:1.05)",
+      "neg": "(worst quality:1.2), (low quality:1.2), lowres, normal quality, (poorly drawn hands:1.5), (too many fingers:1.61051), mutated hands, extra fingers, interlocked fingers, badly drawn hands and fingers, anatomically incorrect hands, anatomical nonsense, bad anatomy, extra toes, blurry, jpeg artifacts, chromatic aberration, artistic error, unfinished, multiple views, comic, censored, simple background, transparent, face backlighting, backlighting, shiny skin, centered, watermark, text, logo, signature, artist name, web address, safe_neg, very displeasing, displeasing, oldest, early, scan.",
+      "ratio": "832x1216",
+      "sampler": "k_euler_ancestral",
+      "noise": "karras",
+      "steps": 28,
+      "cfg": 6,
+      "rescale": 0,
+      "seed": -1
+    }
+  ]
+}
