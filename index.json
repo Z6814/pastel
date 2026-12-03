@@ -1,0 +1,19 @@
+{
+  "xb": "xb-style-index",
+  "v": 1,
+  "name": "砂糖画风库（示例）",
+  "items": [
+    {
+      "name": "粉彩厚涂",
+      "eng": "nai",
+      "desc": "奶油色调，厚涂笔触，NAI 4.5 通用",
+      "url": "styles/nai-pastel.json"
+    },
+    {
+      "name": "霓虹赛博",
+      "eng": "gpt",
+      "desc": "冷调霓虹，体积雾，夜景人像",
+      "url": "styles/gpt-neon.json"
+    }
+  ]
+}
